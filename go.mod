@@ -7,7 +7,7 @@ require (
 	github.com/syndtr/goleveldb v1.0.0
 	github.com/ubgo/buildinfo v0.1.2
 	github.com/ubgo/voltkit/skillcmd v0.2.2
-	github.com/ubgo/voltkit/versioncmd v0.2.3
+	github.com/ubgo/voltkit/versioncmd v0.2.4
 )
 
 require (
