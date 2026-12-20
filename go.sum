@@ -25,8 +25,8 @@ github.com/ubgo/voltkit/output v0.2.2 h1:8lQxclTwFR9ucq6lisoBOErOA6N5LnqU7mlzv+T
 github.com/ubgo/voltkit/output v0.2.2/go.mod h1:bjN9RmQAhzxvdrKoU3qfqM0ZKv6wYLpz/5aneKum57s=
 github.com/ubgo/voltkit/skillcmd v0.2.2 h1:NYApj8zsgF9mmoohrnupZ2CZE2iUfW2Rfh+jUQBJXOQ=
 github.com/ubgo/voltkit/skillcmd v0.2.2/go.mod h1:hdmCCSXDrAEnQz/HtZx+ABDsShYZHaIcOA0Lab9N3V0=
-github.com/ubgo/voltkit/versioncmd v0.2.3 h1:LjzyLRTVE/2Q2/cP1zvopOgHxnnLzXY7CZEOIh2eFSA=
-github.com/ubgo/voltkit/versioncmd v0.2.3/go.mod h1:uYEPcoERNOGGfOR8fZXUoqPUUkwakexZxVjbymXYWpI=
+github.com/ubgo/voltkit/versioncmd v0.2.4 h1:58vevH+nueKx9M7K66N9RO3OnsC38CjQPbyYJKedxMM=
+github.com/ubgo/voltkit/versioncmd v0.2.4/go.mod h1:BCHrCST9s5xujYQoDKsnKFiYqKPnX2nr76CLG9k55J8=
 go.yaml.in/yaml/v3 v3.0.4/go.mod h1:DhzuOOF2ATzADvBadXxruRBLzYTpT36CKvDb3+aBEFg=
 golang.org/x/net v0.0.0-20180906233101-161cd47e91fd h1:nTDtHvHSdCn1m6ITfMRqtOd/9+7a3s8RBNOZ3eYZzJA=
 golang.org/x/net v0.0.0-20180906233101-161cd47e91fd/go.mod h1:mL1N/T3taQHkDXs73rZJwtUhF3w3ftmwwsq0BUmARs4=
